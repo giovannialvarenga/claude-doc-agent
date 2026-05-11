@@ -1,0 +1,13 @@
+{
+  "name": "claude-doc-agent",
+  "description": "Fills technical documentation templates via business interview + repo analysis. Never assumes — every piece of information is confirmed.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Giovanni Alvarenga",
+    "email": "giovannialvarenga@paceagile.com"
+  },
+  "homepage": "https://github.com/giovannialvarenga/claude-doc-agent",
+  "repository": "https://github.com/giovannialvarenga/claude-doc-agent",
+  "license": "MIT",
+  "keywords": ["documentation", "technical", "architecture", "interview"]
+}

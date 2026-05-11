@@ -1,0 +1,13 @@
+{
+  "name": "claude-doc-agent",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "plugin.js",
+  "description": "Claude Code plugin — fills technical documentation templates via business interview + repo analysis",
+  "keywords": ["claude", "claude-code", "documentation", "technical", "architecture"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/giovannialvarenga/claude-doc-agent.git"
+  }
+}
